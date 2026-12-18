@@ -141,4 +141,12 @@ I am doing DSA in java .
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/swapnil0045/DSA/tree/master/2396-strictly-palindromic-number) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/swapnil0045/DSA/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/swapnil0045/DSA/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
