@@ -41,6 +41,7 @@ I am doing DSA in java .
 | [0125-valid-palindrome](https://github.com/swapnil0045/DSA/tree/master/0125-valid-palindrome) |
 | [0171-excel-sheet-column-number](https://github.com/swapnil0045/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/swapnil0045/DSA/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/swapnil0045/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/swapnil0045/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0763-partition-labels](https://github.com/swapnil0045/DSA/tree/master/0763-partition-labels) |
 | [0942-di-string-match](https://github.com/swapnil0045/DSA/tree/master/0942-di-string-match) |
@@ -105,6 +106,7 @@ I am doing DSA in java .
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/swapnil0045/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/swapnil0045/DSA/tree/master/0125-valid-palindrome) |
+| [0345-reverse-vowels-of-a-string](https://github.com/swapnil0045/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/swapnil0045/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0763-partition-labels](https://github.com/swapnil0045/DSA/tree/master/0763-partition-labels) |
 | [0942-di-string-match](https://github.com/swapnil0045/DSA/tree/master/0942-di-string-match) |
