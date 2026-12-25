@@ -28,6 +28,7 @@ I am doing DSA in java .
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/swapnil0045/DSA/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/swapnil0045/DSA/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/swapnil0045/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3925-concatenate-array-with-reverse](https://github.com/swapnil0045/DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -89,6 +90,7 @@ I am doing DSA in java .
 | [2161-partition-array-according-to-given-pivot](https://github.com/swapnil0045/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/swapnil0045/DSA/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [3271-hash-divided-string](https://github.com/swapnil0045/DSA/tree/master/3271-hash-divided-string) |
+| [3925-concatenate-array-with-reverse](https://github.com/swapnil0045/DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Greedy
 |  |
 | ------- |
